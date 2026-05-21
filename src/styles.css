@@ -1,0 +1,228 @@
+@import "tailwindcss" source(none);
+@source "../src";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+/*
+ * Barbershop CRM — Charcoal + Warm Gold premium dark theme.
+ * All colors in oklch.
+ */
+
+@theme inline {
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 8px);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-ring-offset-background: var(--background);
+  --color-gold: var(--gold);
+  --color-gold-foreground: var(--gold-foreground);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --font-display: "Playfair Display", "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+}
+
+:root {
+  --radius: 0.625rem;
+
+  /* Charcoal canvas */
+  --background: oklch(0.16 0.005 60);
+  --foreground: oklch(0.96 0.01 80);
+
+  --card: oklch(0.21 0.006 60);
+  --card-foreground: oklch(0.96 0.01 80);
+  --popover: oklch(0.21 0.006 60);
+  --popover-foreground: oklch(0.96 0.01 80);
+
+  /* Warm gold primary */
+  --primary: oklch(0.78 0.13 80);
+  --primary-foreground: oklch(0.16 0.005 60);
+
+  --secondary: oklch(0.26 0.008 60);
+  --secondary-foreground: oklch(0.96 0.01 80);
+
+  --muted: oklch(0.24 0.006 60);
+  --muted-foreground: oklch(0.68 0.012 70);
+
+  --accent: oklch(0.78 0.13 80);
+  --accent-foreground: oklch(0.16 0.005 60);
+
+  --destructive: oklch(0.6 0.22 25);
+  --destructive-foreground: oklch(0.98 0.01 80);
+
+  --border: oklch(0.3 0.008 60);
+  --input: oklch(0.3 0.008 60);
+  --ring: oklch(0.78 0.13 80);
+
+  --gold: oklch(0.78 0.13 80);
+  --gold-foreground: oklch(0.16 0.005 60);
+
+  --sidebar: oklch(0.13 0.005 60);
+  --sidebar-foreground: oklch(0.92 0.01 80);
+  --sidebar-primary: oklch(0.78 0.13 80);
+  --sidebar-primary-foreground: oklch(0.16 0.005 60);
+  --sidebar-accent: oklch(0.22 0.006 60);
+  --sidebar-accent-foreground: oklch(0.96 0.01 80);
+  --sidebar-border: oklch(0.28 0.008 60);
+  --sidebar-ring: oklch(0.78 0.13 80);
+
+  --gradient-gold: linear-gradient(135deg, oklch(0.82 0.13 85) 0%, oklch(0.7 0.14 70) 100%);
+  --gradient-dark: linear-gradient(180deg, oklch(0.18 0.005 60) 0%, oklch(0.13 0.005 60) 100%);
+  --shadow-elegant: 0 20px 60px -20px oklch(0 0 0 / 0.6);
+  --shadow-gold: 0 10px 40px -10px oklch(0.78 0.13 80 / 0.35);
+}
+
+.dark {
+  /* Same as :root — this app is dark by default */
+  --background: oklch(0.16 0.005 60);
+  --foreground: oklch(0.96 0.01 80);
+  --card: oklch(0.21 0.006 60);
+  --card-foreground: oklch(0.96 0.01 80);
+  --popover: oklch(0.21 0.006 60);
+  --popover-foreground: oklch(0.96 0.01 80);
+  --primary: oklch(0.78 0.13 80);
+  --primary-foreground: oklch(0.16 0.005 60);
+  --secondary: oklch(0.26 0.008 60);
+  --secondary-foreground: oklch(0.96 0.01 80);
+  --muted: oklch(0.24 0.006 60);
+  --muted-foreground: oklch(0.68 0.012 70);
+  --accent: oklch(0.78 0.13 80);
+  --accent-foreground: oklch(0.16 0.005 60);
+  --destructive: oklch(0.6 0.22 25);
+  --destructive-foreground: oklch(0.98 0.01 80);
+  --border: oklch(0.3 0.008 60);
+  --input: oklch(0.3 0.008 60);
+  --ring: oklch(0.78 0.13 80);
+  --gold: oklch(0.78 0.13 80);
+  --gold-foreground: oklch(0.16 0.005 60);
+  --sidebar: oklch(0.13 0.005 60);
+  --sidebar-foreground: oklch(0.92 0.01 80);
+  --sidebar-primary: oklch(0.78 0.13 80);
+  --sidebar-primary-foreground: oklch(0.16 0.005 60);
+  --sidebar-accent: oklch(0.22 0.006 60);
+  --sidebar-accent-foreground: oklch(0.96 0.01 80);
+  --sidebar-border: oklch(0.28 0.008 60);
+  --sidebar-ring: oklch(0.78 0.13 80);
+}
+
+@layer base {
+  * {
+    border-color: var(--color-border);
+  }
+
+  html {
+    font-family: var(--font-sans);
+  }
+
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-feature-settings: "ss01", "cv11";
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+    letter-spacing: -0.01em;
+  }
+
+  /* Touch / pointer feedback: subtle scale on press for any [data-tap] element. */
+  [data-tap]:active {
+    transform: scale(0.97);
+  }
+}
+
+/*
+ * POS micro-interactions.
+ * Keep durations short (<200ms) so the system feels instant.
+ */
+@layer utilities {
+  /* New ticket: fade + slide + pulse ring */
+  @keyframes pos-ticket-in {
+    0%   { opacity: 0; transform: translateY(8px) scale(0.98); }
+    60%  { opacity: 1; transform: translateY(0)   scale(1.01); }
+    100% { opacity: 1; transform: translateY(0)   scale(1); }
+  }
+  .animate-ticket-in { animation: pos-ticket-in 280ms cubic-bezier(0.2, 0.8, 0.2, 1) both; }
+
+  @keyframes pos-pulse-ring {
+    0%, 100% { box-shadow: 0 0 0 0 color-mix(in oklab, var(--destructive) 55%, transparent); }
+    50%      { box-shadow: 0 0 0 6px color-mix(in oklab, var(--destructive) 0%, transparent); }
+  }
+  .animate-pulse-ring { animation: pos-pulse-ring 1.6s ease-in-out infinite; }
+
+  /* Payment success: card slides+fades out */
+  @keyframes pos-card-out {
+    0%   { opacity: 1; transform: translateX(0)    scale(1); max-height: 600px; }
+    60%  { opacity: 0; transform: translateX(40px) scale(0.96); max-height: 600px; }
+    100% { opacity: 0; transform: translateX(40px) scale(0.96); max-height: 0; padding: 0; margin: 0; border-width: 0; }
+  }
+  .animate-card-out { animation: pos-card-out 380ms cubic-bezier(0.4, 0, 0.2, 1) both; pointer-events: none; }
+
+  /* Big check stamp on payment success */
+  @keyframes pos-check-pop {
+    0%   { opacity: 0; transform: scale(0.4) rotate(-8deg); }
+    60%  { opacity: 1; transform: scale(1.15) rotate(0deg); }
+    100% { opacity: 1; transform: scale(1) rotate(0deg); }
+  }
+  .animate-check-pop { animation: pos-check-pop 360ms cubic-bezier(0.2, 0.9, 0.3, 1.2) both; }
+
+  /* Errors: short horizontal shake */
+  @keyframes pos-shake {
+    0%, 100% { transform: translateX(0); }
+    20%      { transform: translateX(-6px); }
+    40%      { transform: translateX(6px); }
+    60%      { transform: translateX(-4px); }
+    80%      { transform: translateX(4px); }
+  }
+  .animate-shake { animation: pos-shake 320ms cubic-bezier(0.36, 0.07, 0.19, 0.97) both; }
+
+  /* Soft number flip for live totals */
+  @keyframes pos-number-flip {
+    0%   { opacity: 0; transform: translateY(-6px); }
+    100% { opacity: 1; transform: translateY(0); }
+  }
+  .animate-number-flip { animation: pos-number-flip 180ms ease-out both; }
+
+  /* Focus mode (charge dialog) — dim everything outside */
+  .focus-mode-dim { filter: brightness(0.55) saturate(0.9); transition: filter 200ms ease-out; }
+
+  @media (prefers-reduced-motion: reduce) {
+    .animate-ticket-in,
+    .animate-pulse-ring,
+    .animate-card-out,
+    .animate-check-pop,
+    .animate-shake,
+    .animate-number-flip {
+      animation: none !important;
+    }
+    [data-tap]:active { transform: none; }
+  }
+}
+

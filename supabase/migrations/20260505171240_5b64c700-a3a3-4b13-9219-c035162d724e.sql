@@ -1,0 +1,2 @@
+ALTER TABLE public.tickets DROP CONSTRAINT IF EXISTS tickets_source_check;
+ALTER TABLE public.tickets ADD CONSTRAINT tickets_source_check CHECK (source = ANY (ARRAY['manual'::text, 'ai_analysis'::text, 'appointment'::text, 'walk_in'::text]));
